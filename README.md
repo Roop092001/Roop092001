@@ -33,7 +33,7 @@
 
 ### 💼 Experience
 
-**Walmart — Warehouse Associate**  
+**Large Retailer — Warehouse Associate**  
 *May 2025 – Present*
 - Receive, sort and organize incoming shipments
 - Perform cycle counts, random counts and inventory audits
