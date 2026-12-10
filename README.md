@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=520&lines=Warehouse+%26+Inventory+Operations;Business+Administration+Graduate;Team+Leadership+%26+Customer+Service" alt="Typing SVG" />
 </p>
 
-- 🔭 I’m currently working as a **Warehouse Associate at Walmart**
+- 🔭 I’m currently working as a **Warehouse Associate**
 - 📦 Experienced in **receiving, sorting, inventory counts, audits, damage processing, order picking, packing and outbound staging**
 - 🖥️ Comfortable using **handheld scanners, warehouse management systems (WMS), Microsoft Office and Outlook**
 - 🎵 I also manage the day-to-day operations of **Btown Music Studios**, including scheduling, staffing coordination, payments and invoices
